@@ -26,21 +26,25 @@ Each row links to the problem statement. IDs follow `Unit-Chapter-Question`.
 | [02-03-05](Chapter_03/Q_02_03_05/02-03-05.md) | Blast Off!                  |
 | [02-03-06](Chapter_03/Q_02_03_06/02-03-06.md) | First and Third Occurrences |
 
-
-
 ## Chapter 4 - While Loops
 
-| Problem                                       | Title                       |
-| --------------------------------------------- | --------------------------- |
-| [02-04-01](Chapter_04/Q_02_04_01/02-04-01.md) | A Girl Has No Name          |
-| [02-04-02](Chapter_04/Q_02_04_02/02-04-02.md) | One Hundred and Eighty!            |
-| [02-04-03](Chapter_04/Q_02_04_03/02-04-03.md) | Hit the Bullseye                   |
-
+| Problem                                       | Title                   |
+| --------------------------------------------- | ----------------------- |
+| [02-04-01](Chapter_04/Q_02_04_01/02-04-01.md) | A Girl Has No Name      |
+| [02-04-02](Chapter_04/Q_02_04_02/02-04-02.md) | One Hundred and Eighty! |
+| [02-04-03](Chapter_04/Q_02_04_03/02-04-03.md) | Hit the Bullseye        |
 
 ## Chapter 5 - Nested Loops
 
-| Problem                            | Title                     |
-| ---------------------------------- | ------------------------- |
-| [02-05-01](Chapter-05/02-05-01.md) | Asterisk Rectangle (easy) |
-| [02-05-02](Chapter-05/02-05-02.md) | Multiplication Table      |
-| [02-05-03](Chapter-05/02-05-03.md) | Number Triangle (easy)    |
+| Problem                                       | Title                     |
+| --------------------------------------------- | ------------------------- |
+| [02-05-01](Chapter_05/Q_02_05_01/02-05-01.md) | Asterisk Rectangle (easy) |
+| [02-05-02](Chapter_05/Q_02_05_02/02-05-02.md) | Multiplication Table      |
+| [02-05-03](Chapter_05/Q_02_05_03/02-05-03.md) | Number Triangle (easy)    |
+
+## Chapter 6
+
+| Problem                                       | Title                 |
+| --------------------------------------------- | --------------------- |
+| [02-06-01](Chapter_06/Q_02_06_01/02-06-01.md) | Secret Agent Messages |
+| [02-06-02](Chapter_06/Q_02_06_02/02-06-02.md) | Enhanced Agent Cipher |
