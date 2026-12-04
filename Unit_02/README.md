@@ -42,7 +42,7 @@ Each row links to the problem statement. IDs follow `Unit-Chapter-Question`.
 | [02-05-02](Chapter_05/Q_02_05_02/02-05-02.md) | Multiplication Table      |
 | [02-05-03](Chapter_05/Q_02_05_03/02-05-03.md) | Number Triangle (easy)    |
 
-## Chapter 6
+## Chapter 6 - Looping Through Strings & Ciphers
 
 | Problem                                       | Title                 |
 | --------------------------------------------- | --------------------- |

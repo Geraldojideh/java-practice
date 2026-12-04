@@ -698,7 +698,7 @@ public class Test {
         List<String> ids;
         try (Stream<Path> dirs = Files.list(Paths.get("tests"))) {
             ids = dirs.filter(Files::isDirectory).map(p -> p.getFileName().toString())
-                    .sorted(Test::compareProblemIds).collect(Collectors.toList());
+                    .sorted(TestCode::compareProblemIds).collect(Collectors.toList());
         }
 
         int questionsPassed = 0;
